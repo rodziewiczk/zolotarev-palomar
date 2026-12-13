@@ -1,0 +1,82 @@
+version: "v0.4"
+project:
+  name: "Zolotarev’s conjecture on the sharp i.i.d. Berry–Esseen constant"
+  description: >-
+    For independent copies of a centered real random variable of variance one
+    with finite third absolute moment, we determine the least universal
+    constant in the Berry–Esseen inequality for Kolmogorov distance.
+    At each positive sample size the supremum of the normalized error over
+    all such laws equals the supremum over standardized Bernoulli laws.
+    These suprema are strictly below (3 + √10)/(6√(2π)) and converge to it.
+  authors: ["Bartosz Kołodziejek", "Kacper Rodziewicz"]
+  responsible_maintainers: ["Kacper Rodziewicz"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.PR]
+  msc2020: ["60F05"]
+sources:
+  - title: "The sharp iid Berry–Esseen inequality: Analytic reductions and exact certificate proof"
+    authors: ["Kacper Rodziewicz", "Bartosz Kołodziejek"]
+    type: paper
+    location: "https://hexagonmath.org/2610.00590v2"
+    relationship: adapts
+    note: >-
+      The sharp constant and the normalization agree. This development takes a
+      different route via equality of the two suprema at each sample size.
+  - title: "The optimal Berry–Esseen constant in the binomial case"
+    authors: ["Jona Schulz"]
+    type: other
+    location: "https://d-nb.info/1197702695/34"
+    relationship: independently-proves
+    note: >-
+      Theorem 1 of the doctoral dissertation concerns the two-point case.
+      The Lean argument proves the needed bound internally and gives strict
+      inequality even for the fixed-size supremum.
+  - title: "Limits for a distribution, if the characteristic function is given in a finite domain"
+    authors: ["H. Prawitz"]
+    type: paper
+    relationship: background
+    note: "Scandinavian Actuarial Journal (1972), 138–154. Fourier smoothing."
+related_formalizations:
+  - id: "https://github.com/rodziewiczk/berry-esseen-iid-proof/tree/09da549eb3386047730dcc67c91f57e69582bdde/lean"
+    relationship: builds-on
+    note: >-
+      Reuses the probability model, statements, selected analytic lemmas and
+      certificate infrastructure. The previous final theorem is not imported.
+status:
+  scope: >-
+    The i.i.d. result for positive sample sizes, including strictness, equality
+    of suprema, optimality and convergence. No classification of maximizing
+    laws or quantitative stability assertion is included.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        AI agents developed mathematical arguments and Lean proofs, generated
+        exact certificates, adapted prior Lean sources, assembled the Lake
+        project and prepared the comparison under human direction.
+  notes: >-
+    The project involved substantial AI-generated mathematics and code.
+    No external numerical oracle is assumed in the submitted theorem.
+fidelity:
+  divergences: >-
+    The proof architecture differs from the paper. The fixed-size reduction
+    and strict bounds strengthen the universal inequality. The comparison
+    does not certify the text or the auxiliary software of the paper.
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Automated source and statement checks by Codex. No independent human
+    peer review of this version is claimed.
+alignment:
+  namespace: SharpIID
+  statements:
+    - source: "Sharp i.i.d. constant and fixed-size two-point optimality"
+      lean: SharpIID.zolotarev
+      module: Solution
+      status: proved
+      note: "One conjunction includes the direct inequality, equality and strictness at each index, least upper bound and convergence."
