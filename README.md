@@ -84,6 +84,8 @@ conjunction. The allowed axioms are `propext`, `Quot.sound` and
 additionally isolates the statement, exports both modules and replays
 the proof in independent kernels. A local check alone does not register a result.
 
+See the [local benchmark](checks/local-benchmark.md) for timings and independent kernel results.
+
 ## Sources and scope
 
 - [Rodziewicz and Kołodziejek, *The sharp iid Berry–Esseen inequality*](https://hexagonmath.org/2610.00590v2)

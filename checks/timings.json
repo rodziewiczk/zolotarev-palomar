@@ -1,0 +1,51 @@
+{
+  "commit": "a6ee7097cb06b26bb57bab3e4fe3a3c64f72fcda",
+  "runs": {
+    "clean": {
+      "exit": 0,
+      "elapsed": 1452.54,
+      "peak_anon_mapped": 13576187904,
+      "peak_cgroup": 14675587072,
+      "avg_cores": 7.32
+    },
+    "exportChallenge": {
+      "exit": 0,
+      "elapsed": 12.09,
+      "peak_anon_mapped": 545751040,
+      "peak_cgroup": 825958400,
+      "avg_cores": 0.97,
+      "sha256": "d64fda005b578dae2db20328c5cd82043092308c011da7fcc95b626302db89c8",
+      "bytes": 174281557
+    },
+    "exportSolution": {
+      "exit": 0,
+      "elapsed": 38.5,
+      "peak_anon_mapped": 1180962816,
+      "peak_cgroup": 2049368064,
+      "avg_cores": 0.98,
+      "sha256": "35007c60e2bc48862b19831f8275dfd7f4d5c486c7a1f8880e42409a6fa50b88",
+      "bytes": 729186749
+    },
+    "comparator": {
+      "exit": 0,
+      "elapsed": 5803.66,
+      "peak_anon_mapped": 5076500480,
+      "peak_cgroup": 5107396608,
+      "avg_cores": 1.01
+    },
+    "ron": {
+      "exit": 0,
+      "elapsed": 1501.09,
+      "peak_anon_mapped": 3966152704,
+      "peak_cgroup": 4179177472,
+      "avg_cores": 2.02
+    },
+    "nano": {
+      "exit": 124,
+      "elapsed": 1800.51,
+      "peak_anon_mapped": 6714851328,
+      "peak_cgroup": 6763835392,
+      "avg_cores": 4.04
+    }
+  }
+}
